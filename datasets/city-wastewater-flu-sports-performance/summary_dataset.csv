@@ -1,0 +1,6 @@
+split,sample_games,field_margin_pts,field_total_pts,field_win_rate_delta_pp,book_hit_rate_pct,book_hit_rate_basis,book_roi_pct,book_q_value,book_note,citation_url,license,as_of
+NFL COVID wastewater fade,79,-1.4,-2.0,,54.4,ATS,,1.0,pure myth,https://sharksnip.com/blog/2026-12-09-we-tracked-city-sewage-to-catch-nfl-flu-games,CC-BY-4.0,2026-12-09
+NFL COVID surge Unders,120,,-0.7,,55.0,O/U,,,noise,https://sharksnip.com/blog/2026-12-09-we-tracked-city-sewage-to-catch-nfl-flu-games,CC-BY-4.0,2026-12-09
+NFL home-city flu surge,283,0.3,,,50.5,ATS,,,coin flip,https://sharksnip.com/blog/2026-12-09-we-tracked-city-sewage-to-catch-nfl-flu-games,CC-BY-4.0,2026-12-09
+NBA home-city flu surge,919,-0.3,,,48.6,hit rate,,,coin flip,https://sharksnip.com/blog/2026-12-09-we-tracked-city-sewage-to-catch-nfl-flu-games,CC-BY-4.0,2026-12-09
+NHL home-city flu surge,552,0.1,,,50.7,hit rate,,,coin flip,https://sharksnip.com/blog/2026-12-09-we-tracked-city-sewage-to-catch-nfl-flu-games,CC-BY-4.0,2026-12-09

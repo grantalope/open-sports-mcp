@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Open Sports MCP & Open-Science Sports Analytics Datasets"
+message: "If you use this MCP client guide, starter scripts, agent skill, or CC-BY-4.0 empirical sports datasets in research, journalism, or software, please cite Shark Snip."
+type: software
+authors:
+  - name: "Shark Snip Research"
+    website: "https://sharksnip.com"
+repository-code: "https://github.com/grantalope/open-sports-mcp"
+url: "https://sharksnip.com/mcp"
+abstract: "Keyless, read-only Model Context Protocol (MCP) server documentation, zero-dependency Python 3.9+/Node 20+ starter scripts, MIT-licensed agent skill, CC-BY-4.0 empirical sports-analytics summary datasets (NFL elevated-wind closing-line residuals, 90-day player prop right-skew, Dec 9, 2026 1,030-myth audit, pro-sports charter fatigue, wastewater illness correlation), a keyless deterministic Monte Carlo evaluation API, and links to zero-upload browser calibration and betting-math calculators."
+keywords:
+  - model-context-protocol
+  - sports-analytics
+  - nfl
+  - nba
+  - nhl
+  - mlb
+  - open-science
+  - calibration
+  - kelly-criterion
+  - monte-carlo
+  - sports-weather
+license: MIT
+date-released: "2026-12-11"

@@ -1,0 +1,6 @@
+split,sample_games,field_margin_pts,field_total_pts,field_win_rate_delta_pp,book_hit_rate_pct,book_hit_rate_basis,book_roi_pct,book_q_value,book_note,citation_url,license,as_of
+New Orleans Overs,235,,4.4,,51.5,O/U,-0.5,,priced in,https://sharksnip.com/blog/2026-12-09-new-orleans-vegas-miami-nightlife-hangover-data,CC-BY-4.0,2026-12-09
+New Orleans Home ATS,229,0.2,,,44.5,ATS,-13.2,,,https://sharksnip.com/blog/2026-12-09-new-orleans-vegas-miami-nightlife-hangover-data,CC-BY-4.0,2026-12-09
+Miami Home ATS,217,-1.4,-2.0,,47.9,ATS,-7.4,,,https://sharksnip.com/blog/2026-12-09-new-orleans-vegas-miami-nightlife-hangover-data,CC-BY-4.0,2026-12-09
+Las Vegas Home ATS,55,-4.6,,,54.5,ATS,,1.0,,https://sharksnip.com/blog/2026-12-09-new-orleans-vegas-miami-nightlife-hangover-data,CC-BY-4.0,2026-12-09
+NBA Party-City Favorites,235,6.2,,,71.5,ML,,,"real, priced in",https://sharksnip.com/blog/2026-12-09-new-orleans-vegas-miami-nightlife-hangover-data,CC-BY-4.0,2026-12-09

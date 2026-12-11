@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Sports MCP &amp; CC-BY-4.0 Sports Analytics Datasets — Shark Snip</title>
+  <meta name="description" content="Free, keyless, read-only sports analytics MCP server (https://mcp.sharksnip.com/mcp), CC-BY-4.0 empirical sports datasets, and deterministic Monte Carlo betting-math tools by Shark Snip." />
+  <link rel="canonical" href="https://grantalope.github.io/open-sports-mcp/" />
+  <meta property="og:title" content="Open Sports MCP &amp; Open-Science Sports Datasets" />
+  <meta property="og:description" content="18 keyless read-only MCP tools, 5 MCP resources, CC-BY-4.0 empirical sports CSV/JSON datasets, and deterministic Monte Carlo evaluation API — zero API keys, zero sportsbook kickbacks." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://grantalope.github.io/open-sports-mcp/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+        "name": "Open Sports MCP",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Cross-platform",
+        "url": "https://sharksnip.com/mcp",
+        "codeRepository": "https://github.com/grantalope/open-sports-mcp",
+        "license": "https://opensource.org/licenses/MIT",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "Shark Snip", "url": "https://sharksnip.com" }
+      },
+      {
+        "@type": "DataCatalog",
+        "name": "Shark Snip Open-Science Sports Analytics Datasets",
+        "url": "https://sharksnip.com/data-catalog",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creator": { "@type": "Organization", "name": "Shark Snip Research", "url": "https://sharksnip.com" }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --paper: #f7f3ea;
+      --card: #fffdf8;
+      --ink: #17212b;
+      --muted: #4b5a69;
+      --line: #d9d1c2;
+      --accent: #0b6e4f;
+      --accent-soft: #e6f4ee;
+      --navy: #0e3a5c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    header { border-bottom: 2px solid var(--ink); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.9rem, 4vw, 2.9rem); line-height: 1.12; margin: 0.45rem 0 0.85rem; }
+    .lead { font-size: 1.1rem; color: var(--muted); max-width: 72ch; margin: 0 0 1.25rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .btn { display: inline-block; padding: 0.65rem 1.1rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.92rem; border: 1px solid var(--ink); color: var(--ink); background: var(--card); }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1.15rem 1.25rem; }
+    .card h3 { margin: 0 0 0.45rem; font-size: 1.02rem; color: var(--navy); }
+    .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    pre { background: #141c24; color: #eef5f2; padding: 1rem 1.15rem; border-radius: 8px; overflow-x: auto; font-size: 0.86rem; line-height: 1.5; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    h2 { font-family: Georgia, serif; font-size: 1.45rem; margin: 2.2rem 0 0.75rem; border-bottom: 1px solid var(--line); padding-bottom: 0.35rem; }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); font-size: 0.9rem; }
+    th, td { text-align: left; padding: 0.65rem 0.8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--accent-soft); color: var(--ink); font-weight: 700; }
+    a { color: var(--navy); }
+    footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: 0.88rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">Open Sports MCP · Streamable HTTP · Zero API Keys · Zero Sportsbook Kickbacks</div>
+      <h1>Keyless Sports Analytics MCP Server &amp; CC-BY-4.0 Open-Science Datasets</h1>
+      <p class="lead">
+        Connect Claude Code, Claude, Codex, Cursor, Windsurf, Devin Local, or ChatGPT to <strong>18 read-only MCP tools</strong>, <strong>5 MCP resources</strong>, six CC-BY-4.0 empirical sports datasets, and a deterministic Monte Carlo execution-friction API — built by <a href="https://sharksnip.com">Shark Snip</a>.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://sharksnip.com/mcp">Open MCP Setup Guide</a>
+        <a class="btn" href="https://sharksnip.com/data-catalog">Browse Open Data Catalog</a>
+        <a class="btn" href="https://sharksnip.com/picks/nfl">Live NFL Picks</a>
+        <a class="btn" href="https://sharksnip.com/results">Audited Results Ledger</a>
+        <a class="btn" href="https://github.com/grantalope/open-sports-mcp">View GitHub Repo</a>
+      </div>
+    </header>
+
+    <h2>30-Second Install</h2>
+    <pre><code># Claude Code
+claude mcp add --transport http open-sports-mcp https://mcp.sharksnip.com/mcp
+
+# Codex CLI
+codex mcp add open-sports-mcp --url https://mcp.sharksnip.com/mcp
+
+# Deterministic Monte Carlo &amp; Kelly Execution API (zero auth)
+curl -sS "https://sharksnip.com/api/v1/public/monte/evaluate?fairProb=0.58&amp;bookOdds=-110&amp;bankroll=1000&amp;kellyFraction=0.25&amp;numBets=100&amp;edgeDecayBps=25&amp;holdPct=4.5&amp;seed=42"</code></pre>
+
+    <div class="grid">
+      <div class="card">
+        <h3>18 Keyless MCP Tools</h3>
+        <p>NFL/NBA/NHL/MLB fair-odds previews, NWS weather across all 32 NFL teams, 15-minute market pulse, 60-second alpha tape, Kalshi vs. sportsbook spreads, DFS late swap, NFL fantasy ROS rankings, and Division I college power ratings.</p>
+      </div>
+      <div class="card">
+        <h3>Field Effect vs. Book Market</h3>
+        <p>Every study separates on-field impact from closing-line edge — including the <a href="https://sharksnip.com/blog/2026-12-09-we-tested-1030-betting-myths-only-4-beat-vegas">Dec 9, 2026 1,030-myth audit</a> (835 pure myth, 191 real but priced in, 3 fades, 1 unpriced survivor).</p>
+      </div>
+      <div class="card">
+        <h3>Zero-Upload Browser Tools</h3>
+        <p>Client-side <a href="https://sharksnip.com/desk/tools/execution-simulator">Execution Simulator</a>, <a href="https://sharksnip.com/desk/tools/calibration-audit">Calibration Audit</a>, <a href="https://sharksnip.com/desk/tools/no-vig">No-Vig</a>, <a href="https://sharksnip.com/desk/tools/kelly">Kelly</a>, and <a href="https://sharksnip.com/desk/tools/ev">EV</a> calculators at <a href="https://sharksnip.com/desk/tools">sharksnip.com/desk/tools</a>.</p>
+      </div>
+    </div>
+
+    <h2>CC-BY-4.0 Open-Science Datasets (Direct CSV &amp; JSON)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Dataset</th>
+          <th>Summary Finding</th>
+          <th>Downloads</th>
+          <th>Interactive Surface</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Outdoor NFL Wind Physics</strong></td>
+          <td>&minus;3.76 pts/SD closing-total residual &amp; &minus;1.72 pts/SD favorite-side spread residual in the elevated sustained-wind regime</td>
+          <td><a href="https://sharksnip.com/api/v1/public/datasets/nfl-wind-physics-m4?format=csv">CSV</a> · <a href="https://sharksnip.com/api/v1/public/datasets/nfl-wind-physics-m4?format=json">JSON</a></td>
+          <td><a href="https://sharksnip.com/nfl-weather">NFL Weather Physics</a></td>
+        </tr>
+        <tr>
+          <td><strong>NFL Player Prop Unders Right-Skew (90d)</strong></td>
+          <td>4-market implied pooled graded cards: 555/968 Unders (57.33%, +32.23u) vs. 863/1,720 Overs (50.17%, &minus;126.80u), 7.16 pp gap <em>(live API summary row reports 57.2%/49.7%; combines model selection + right-skew across correlated cards)</em></td>
+          <td><a href="https://sharksnip.com/api/v1/public/datasets/nfl-prop-unders-skew-90d?format=csv">CSV</a> · <a href="https://sharksnip.com/api/v1/public/datasets/nfl-prop-unders-skew-90d?format=json">JSON</a></td>
+          <td><a href="https://sharksnip.com/props">Props Studio</a></td>
+        </tr>
+        <tr>
+          <td><strong>1,030 Sports Betting Myths (Dec 9, 2026)</strong></td>
+          <td>835 pure myth (81.07%) · 191 real priced in (18.54%) · 3 fades (0.29%) · 1 unpriced survivor (0.10%)</td>
+          <td><a href="https://sharksnip.com/api/v1/public/datasets/myth-reactor-1030-summary?format=csv">CSV</a> · <a href="https://sharksnip.com/api/v1/public/datasets/myth-reactor-1030-summary?format=json">JSON</a></td>
+          <td><a href="https://sharksnip.com/myths">Betting Myths Lab</a></td>
+        </tr>
+        <tr>
+          <td><strong>Dome Teams Outdoors in December</strong></td>
+          <td>Cold-weather scoring drop vs. closing market spread adjustment</td>
+          <td><a href="https://sharksnip.com/api/v1/public/datasets/dome-teams-december-freeze?format=csv">CSV</a> · <a href="https://sharksnip.com/api/v1/public/datasets/dome-teams-december-freeze?format=json">JSON</a></td>
+          <td><a href="https://sharksnip.com/myths">Betting Myths Lab</a></td>
+        </tr>
+        <tr>
+          <td><strong>Pro Charter Flight &amp; Late Arrivals</strong></td>
+          <td>Opponent charter-fatigue top 25% quartile (n=1,845) &amp; top 10% decile (n=770) are pure myth; visitors landing after 10 PM destination-local time (n=34, 44.1% ATS) under watch</td>
+          <td><a href="https://sharksnip.com/api/v1/public/datasets/nfl-charter-flight-fatigue?format=csv">CSV</a> · <a href="https://sharksnip.com/api/v1/public/datasets/nfl-charter-flight-fatigue?format=json">JSON</a></td>
+          <td><a href="https://sharksnip.com/flight-tracker">Flight Tracker</a></td>
+        </tr>
+        <tr>
+          <td><strong>2024 NFL Red-Zone Efficiency Leaders</strong></td>
+          <td>Team offensive red-zone plays, EPA per play, and success rates vs. 32-team average</td>
+          <td><a href="https://sharksnip.com/api/v1/public/datasets/red-zone-efficiency-2024?format=csv">CSV</a> · <a href="https://sharksnip.com/api/v1/public/datasets/red-zone-efficiency-2024?format=json">JSON</a></td>
+          <td><a href="https://sharksnip.com/blog/research-center">Research Center</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <footer>
+      Published by <a href="https://sharksnip.com">Shark Snip Research</a> · <a href="https://sharksnip.com/how-it-works">How It Works</a> · <a href="https://sharksnip.com/api-docs">Public API Docs</a> · <a href="https://sharksnip.com/llms.txt">llms.txt</a> · <a href="https://sharksnip.com/fantasy/nfl">NFL Fantasy</a> · <a href="https://sharksnip.com/dfs/nfl">NFL DFS</a> · Code: MIT · Datasets: CC-BY-4.0.
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,3 @@
+benchmark_id,target_market,regime_scope,effect_per_sd_pts,units,ci_method,forecast_scope,citation_url,license,as_of
+m4_wind_closing_total_residual,Game Total (Closing Line Residual),elevated_sustained_wind_regime,-3.76,pts/SD,week_clustered_95_block_bootstrap,pregame_sustained_forecast_wind,https://sharksnip.com/data-catalog#nfl-wind-physics-v1,CC-BY-4.0,2026-12-10
+m4_wind_closing_spread_residual,Favorite-Side Point Spread (Closing Line Residual),elevated_sustained_wind_regime,-1.72,pts/SD,week_clustered_95_block_bootstrap,pregame_sustained_forecast_wind,https://sharksnip.com/data-catalog#nfl-wind-physics-v1,CC-BY-4.0,2026-12-10
